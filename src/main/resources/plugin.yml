@@ -2,3 +2,8 @@ name: MinigameArena
 version: 1.0
 main: ru.myserver.minigamearena.MinigameArenaPlugin
 api-version: 1.21
+
+commands:
+  ready:
+    description: "Отметить готовность к телепортации на арену"
+    usage: "/ready"
